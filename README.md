@@ -65,8 +65,8 @@ Terminal command). The permissions:
 Optional, not in the setup list:
 
 - **Calendar** — asked once, only if you turn on «Бриф перед дзвінком» (a short brief before a call).
-- **Translation languages** (macOS 26, optional) — System Settings → General → Language & Region →
-   Translation Languages: download the languages you hear. Ghost says which ones are missing.
+- **Translation languages** (macOS 26) — System Settings → General → Language & Region →
+  Translation Languages: download the languages you hear. Ghost says which ones are missing.
 
 The window has four sections: «Підключення» (setup), «Проєкти», «Питання й тренування» and
 «Налаштування» (rarely needed switches are under its «Додатково»). Then press «Почати»: the window closes, the question-and-answer mode turns on and the panel stays.
