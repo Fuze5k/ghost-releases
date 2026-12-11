@@ -68,7 +68,7 @@ Optional, not in the setup list:
 - **Translation languages** (macOS 26) — System Settings → General → Language & Region →
   Translation Languages: download the languages you hear. Ghost says which ones are missing.
 
-The window has four sections: «Підключення» (setup), «Проєкти», «Питання й тренування» and
+On the left of the window: «Підключення» (setup), your projects under «Проєкти», and
 «Налаштування» (rarely needed switches are under its «Додатково»). Then press «Почати»: the window closes, the question-and-answer mode turns on and the panel stays.
 
 ## Main keys
@@ -87,17 +87,22 @@ The panel never takes the keyboard from the app in front, so slides keep turning
 
 ## Projects («Проєкти»)
 
-A project (a mode) is how Ghost answers plus the materials it answers from. Four come ready:
-«Доповідь», «Питання і захист», «Код і техніка», «Вільний». Write how to answer in plain words and
-drop documents (`.txt`, `.md`, `.rtf`, `.docx`, `.pdf`) into the window or the panel. Ghost splits
+A project (a mode) is how Ghost answers plus the materials it answers from. Several come ready, and
+after the first launch «Співбесіда» (a job interview, you are the candidate) is the current one, so
+Ghost answers an interview with no setup; the others are for a talk, a defence, code, a client call,
+a one-on-one and a science conference. Write how to answer in plain words and
+drop documents (`.txt`, `.md`, `.rtf`, `.docx`, `.pdf`) onto its «Файли й нотатки» page or the panel. Ghost splits
 them into facts once (through the engine) and searches them for each question on the Mac.
-«Питання й тренування» prepares likely questions with draft answers and lets you practice them.
+«Готові питання» prepares likely questions with draft answers and lets you practice them.
+
+The projects are listed in the window's sidebar: one click opens a project, the green mark shows the
+active one, the project Ghost answers in. «Зробити активним» switches to the one you opened.
 
 ## Notes folder
 
-In «Проєкти» → «Нотатки — в усіх проєктах» you can connect a folder of Markdown notes (for example an
+On a project's «Файли й нотатки» page, under «Нотатки — в усіх проєктах», you can connect a folder of Markdown notes (for example an
 Obsidian vault). Ghost reads it on the Mac, never writes into it, and adds the best-matching
-passages to each question, in every project.
+passages to each question, in every project. With Orchestra on the Mac they are also searched by meaning.
 
 ## Call recording
 
@@ -106,8 +111,8 @@ Telegram and others) and records the call's audio and your microphone to
 `~/Library/Application Support/Ghost/Recordings` (~30 MB an hour). After the call the engine writes
 a summary, and a note with the transcript goes to the transcripts folder: `~/Documents/Ghost/Meetings`
 by default (Ghost makes it at the first note; macOS may ask once to allow access to Documents),
-or another folder chosen in «Налаштування».
-«Вимкнути запис» on the panel stops recording this call and moves what was recorded to the Trash.
+or another folder chosen in «Налаштування» → «Додатково» → «Записи дзвінків».
+The panel's «● Запис» menu ends the recording now and keeps the note, or, with «Видалити запис цього дзвінка…», moves the audio and transcript to the Trash.
 Ghost deletes nothing by itself; past 20 GB it asks what to do.
 
 ## Privacy
@@ -127,7 +132,7 @@ Ghost deletes nothing by itself; past 20 GB it asks what to do.
 ## Where Ghost cannot hide
 
 - A projector in mirror mode shows the panel: use an extended desktop.
-- Sharing the whole screen shows the menu bar icon: hide it in «Налаштування» → «Додатково».
+- Sharing the whole screen shows the menu bar icon: hide it in «Налаштування» → «Додатково» → «Вигляд і запуск».
 - A camera filming the screen, and people behind you, see everything.
 - Before an important call, check it yourself: share your screen and look from another device.
 
