@@ -106,7 +106,7 @@ passages to each question, in every project. With Orchestra on the Mac they are 
 
 ## Call recording
 
-Call recording is always on. Ghost notices a call in any app (Zoom, Meet, Teams, Slack, FaceTime,
+Calls are recorded automatically while Ghost is on. Ghost notices a call in any app (Zoom, Meet, Teams, Slack, FaceTime,
 Telegram and others) and records the call's audio and your microphone to
 `~/Library/Application Support/Ghost/Recordings` (~30 MB an hour). After the call the engine writes
 a summary, and a note with the transcript goes to the transcripts folder: `~/Documents/Ghost/Meetings`
@@ -115,15 +115,22 @@ or another folder chosen in «Налаштування» → «Додатков�
 The panel's «● Запис» menu ends the recording now and keeps the note, or, with «Видалити запис цього дзвінка…», moves the audio and transcript to the Trash.
 Ghost deletes nothing by itself; past 20 GB it asks what to do.
 
+When the call ends, Ghost clears the panel and answer context. During a call, «Нова розмова» clears them manually and keeps recording.
+
 ## Privacy
 
+- Public fact lookup sends locally selected public terms to DuckDuckGo, country and series
+  codes to the World Bank, and publication DOIs to Crossref and OpenAlex. The DOI cache
+  starts when the project is loaded. «Автопошук на цю розмову» opts into paid Haiku web
+  searches for this conversation only.
 - Nothing goes to a Ghost server: there is none.
 - Questions, the matching pieces of your materials and notes, and screenshots go only to the engine
   you chose: Anthropic (Claude CLI or API) or OpenAI (Codex). Documents go to it once, to be split into facts.
 - Recordings, transcripts, facts and settings stay on your Mac. The transcript of a call goes only
   to the engine, for its summary. The API key is kept only in the macOS Keychain.
 - English speech is recognized on the Mac; Ukrainian and other languages by Apple's speech servers.
-  Translation runs on the Mac.
+  With an Anthropic API key saved, Ghost sends completed lines and answers to Haiku for translation.
+  Without a key, translation runs on the Mac.
 - The calendar is read only after you turn on «Бриф перед дзвінком».
 - With «Швидко» each answer goes to `api.anthropic.com` with your key: the question, the matching
   passages, the project's materials and a screenshot if you took one. «Економно» uses your subscription's CLI.
